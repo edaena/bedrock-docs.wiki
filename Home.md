@@ -1,5 +1,3 @@
-# Bedrock
-
 Bedrock provides patterns, implementation, and automation for operating production Kubernetes clusters based on a GitOps workflow, building on the best practices we have discovered in working with dozens of deployments with customers in operationalizing Kubernetes clusters.
 
 Bedrock helps you:
