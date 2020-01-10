@@ -19,4 +19,5 @@
 ### Contributing
 * Guidelines
 
-### FAQ
+### FAQs
+* FAQ
