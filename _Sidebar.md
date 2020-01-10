@@ -1,7 +1,7 @@
 # Documentation
 
 ### Getting Started
-* [Why GitOps?](Why-GitOps)
+* [Why GitOps?](Why-GitOps?)
 * [Installing Prerequisites](https://github.com/microsoft/bedrock)
 * [Deploying a First Workload with Bedrock](https://github.com/microsoft/bedrock)
 
