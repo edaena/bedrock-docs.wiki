@@ -1,4 +1,4 @@
-# A First Workload With Bedrock
+## A First Workload With Bedrock
 
 The best way to start learning about Bedrock is walk through the deployment of a cluster and a first workload on it, enabling you to see how Bedrock makes deploying infrastructure easier and how GitOps works first hand.
 
