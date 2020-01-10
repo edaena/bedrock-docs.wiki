@@ -14,7 +14,9 @@
 * Ongoing Operations and Maintenance
 
 ### Community
+* Join Slack
 
 ### Contributing
+* Guidelines
 
 ### FAQ
