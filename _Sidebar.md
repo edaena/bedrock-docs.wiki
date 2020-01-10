@@ -2,8 +2,8 @@
 
 ### Getting Started
 * [Why GitOps](Why-GitOps)
-* [Installing Prerequisites](https://github.com/microsoft/bedrock)
-* [Deploying a First Workload with Bedrock](https://github.com/microsoft/bedrock)
+* [Installing Prerequisites](Installing-Prerequisites)
+* [Deploying a First Workload with Bedrock](Deploying-First-Workload)
 
 ### Going to Production
 * [High Level Deployment Definitions](https://github.com/microsoft/bedrock)
