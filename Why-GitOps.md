@@ -1,5 +1,3 @@
-# Why GitOps?
-
 Kubernetes is, at its heart, a declarative system.  You apply definitions, typically described in YAML document form, of what you want to have exist in the cluster, and Kubernetes works to make that the current state of affairs.  More importantly, it works to keep it that way – working to restore this state through operational failures like the that of a pod or of a node that hosts a set of pods.
 
 A sample resource definition for a Service (which is the Kubernetes concept of an internal endpoint backed by a set of pods) looks like this:
