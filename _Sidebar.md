@@ -14,10 +14,10 @@
 * Ongoing Operations and Maintenance
 
 ### Community
-* [Join Slack](https://github.com/microsoft/bedrock)
+* [Join Slack]((https://join.slack.com/t/bedrockco/shared_invite/enQtNjIwNzg3NTU0MDgzLWRiYzQxM2ZmZjQ2NGE2YjA2YTJmMjg3ZmJmOTQwOWY0MTU3NDVkNDJkZDUyMDExZjIxNTg5NWY3MTI3MzFiN2U) )
 
 ### Contributing
-* [Guidelines](https://github.com/microsoft/bedrock)
+* [Guidelines](Guidelines)
 
 ### FAQs
 * [FAQ](https://github.com/microsoft/bedrock)
