@@ -1,4 +1,4 @@
-# The End to End GitOps Deployment Pipeline
+## The End to End GitOps Deployment Pipeline
 
 As we described in [“Why GitOps?”](./why-gitops.md), a [GitOps](https://www.weave.works/blog/gitops-operations-by-pull-request) workflow uses a git workflow to build, code review, and deploy operational changes to your system.
 
