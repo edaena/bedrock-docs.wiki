@@ -1,4 +1,4 @@
-# Bedrock and SPK Prerequisites
+## Bedrock and SPK Prerequisites
 
 Bedrock utilizes existing tools from the cloud and cloud native ecosystem.  You'll need to install the following prerequisites if you haven't already:
 
